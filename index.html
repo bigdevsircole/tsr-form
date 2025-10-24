@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tech Skill Recommendation Form</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Tech Skill Recommendation Form</h1>
+
+    <form id="skillForm">
+      <label>What are your interests?</label>
+      <select id="interests" multiple>
+        <option value="design">Design</option>
+        <option value="problem-solving">Problem Solving</option>
+        <option value="busingit ess">Business</option>
+        <option value="gaming">Gaming</option>
+        <option value="hardware">Hardware</option>
+      </select>
+
+      <label>What’s your goal?</label>
+      <select id="goals">
+        <option value="remote job">Get a remote job</option>
+        <option value="start a business">Start a business</option>
+        <option value="build apps">Build apps</option>
+        <option value="earn side income">Earn side income</option>
+      </select>
+
+      <label>Your experience level:</label>
+      <select id="experience">
+        <option value="beginner">Beginner</option>
+        <option value="intermediate">Intermediate</option>
+        <option value="advanced">Advanced</option>
+      </select>
+
+      <label>Hours per week you can learn:</label>
+      <input type="number" id="time" placeholder="e.g. 5" />
+
+      <button type="submit">Analyze My Path</button>
+    </form>
+
+    <div id="result" class="hidden">
+      <h2>Your Personalized Tech Path</h2>
+      <p>Based on your answers, here are the best skills to start with and where to learn them:</p>
+      <ul id="recommendations"></ul>
+      <button id="backBtn">Go Back</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
